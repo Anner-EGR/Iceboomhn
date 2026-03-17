@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Iceboom - Bolis de Limón</title>
+
+<style>   
+
+.video-publicidad{
+width:250px;
+height:450px;
+object-fit:cover;
+border-radius:15px;
+margin:20px auto;
+display:block;
+}
+
+.img-publicidad{
+width:250px;
+border-radius:15px;
+margin:20px auto;
+display:block;
+}
+
+body{
+font-family:Arial;
+margin:0;
+background:#f9fff4;
+text-align:center;
+}
+
+/* MENU */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:bold;
+color:#6BAF6B;
+}
+
+.logo img{
+width:40px;
+border-radius:50%;
+}
+
+nav a{
+margin:0 10px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+padding:60px 20px;
+background:linear-gradient(135deg,#f6ffd9,#cfeec1);
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero img{
+width:100%;
+max-width:250px;
+border-radius:20px;
+margin-top:20px;
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+padding:60px 20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+max-width:800px;
+margin:auto;
+}
+
+.beneficio{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* PEDIDO */
+
+.pedido{
+padding:60px 20px;
+background:#f3ffe8;
+}
+
+input{
+padding:10px;
+margin:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#9CD67A;
+border:none;
+color:white;
+border-radius:20px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#86c967;
+}
+
+/* FOOTER */
+
+footer{
+background:#6BAF6B;
+color:white;
+padding:20px;
+margin-top:40px;
+}
+
+@media (max-width:600px){
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero img{
+width:180px;
+}
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<span>Bolis Iceboom</span>
+
+<img src="https://i.postimg.cc/66LspBTv/Logo-Iceboom.png">
+
+</div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#producto">Producto</a>
+<a href="#pedido">Pedido</a>
+
+</nav>
+
+</header>
+
+<video autoplay muted loop playsinline class="video-publicidad">
+<source src="VIDEO PUBLICIDAD.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+<img src="Publicidad 1.png" class="img-publicidad">
+
+<img src="Publicidad 2.png" class="img-publicidad">
+
+<section class="hero animar" id="inicio">
+
+<h1>Bolis Iceboom</h1>
+
+<p>El frío más cool 🍋</p>
+
+<h2>Nuestro Producto</h2>
+
+<img src="https://i.pinimg.com/736x/37/81/22/3781222c174f9e760d4221d6c6bfa152.jpg">
+
+<div class="producto-card">
+<h3>Bolis de Limón</h3>
+<p>L 25</p>
+</div>
+
+</section>
+
+<section class="beneficios animar" id="producto">
+
+<h2>¿Porqué comoprar nuestro producto?</h2>
+
+<div class="grid">
+
+<div class="beneficio">
+🍋 Sabor natural de limón
+</div>
+
+<div class="beneficio">
+🧊 Perfecto para el calor
+</div>
+
+<div class="beneficio">
+💰 Precio accesible
+</div>
+
+<div class="beneficio">
+👨‍🍳 Elaboración artesanal
+</div>
+
+</div>
+
+</section>
+
+<section class="pedido animar" id="pedido">
+
+<h2>Realiza tu pedido</h2>
+
+<form action="https://formsubmit.co/guzmananner14@gmail.com" method="POST">
+
+<input type="text" name="Nombre" placeholder="Tu nombre" required>
+
+<br>
+
+<input type="number" name="Cantidad" placeholder="Cantidad de bolis" required>
+
+<br>
+
+<input type="hidden" name="_captcha" value="false">
+
+<button type="submit">Enviar pedido</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>Iceboom © 2026</p>
+<p>Danlí, El Paraíso</p>
+
+</footer>
+
+</body>
+</html>
